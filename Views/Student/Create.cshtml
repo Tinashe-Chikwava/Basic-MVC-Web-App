@@ -1,0 +1,18 @@
+@model StudentRegistrationMVC.Models.Student //This class here is going to be for the create from, take the data and add it to the student list and then display it
+
+<h2>Add Student</h2>
+<form method= "post">
+    <div class = "form-group mt-2">
+        <label>ID:</label>
+        <input name = "Id" type = "number" class = "form-control" required />
+    </div>
+    <div class = "form-group mt-2">
+        <label>Name:</label>
+        <input name = "Name" type = "text" class = "form-control" required />
+    </div>
+    <div class = "form-group mt-2">
+        <label>Email:</label>
+        <input name = "Email" type = "text" class = "form-control" required />
+    </div>
+    <button type = "submit" class = "btn btn-success mt-3">Save Student</button>
+</form>

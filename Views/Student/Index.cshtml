@@ -1,0 +1,25 @@
+@model List<StudentRegistrationMVC.Models.Student> //This is the file where the view of the students table will be shown
+@{
+ViewData["Title"] = "Student List";
+}
+<a href = "/Student/Create" class = "btn btn-primary mb-3">Add Student</a>
+<h2 class="mb-4">@ViewData["Title"]</h2>
+<table class="table table-striped table-bordered table-hover">
+<thead class="table-dark">
+<tr>
+<th scope="col">Id</th>
+<th scope="col">Name</th>
+<th scope="col">Email</th>
+</tr>
+</thead>
+<tbody>
+@foreach (var item in Model) //This iterates through each Students in the list to show it here
+{
+<tr>
+<td>@item.Id</td>
+<td>@item.Name</td>
+<td>@item.Email</td>
+</tr>
+}
+</tbody>
+</table>
